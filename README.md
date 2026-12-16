@@ -1,4 +1,4 @@
-# essentials
+# essential_skills
 
 A production-readiness standard for every app, website or system I build. 449 rules in 13 categories, each with **why**, **how**, and **how to check**, so it works both while building and as a pre-launch audit.
 
@@ -10,7 +10,7 @@ Severity: **P0** blocks launch · **P1** fix before/just after launch · **P2** 
 
 **Claude Code (all projects)**
 ```bash
-git clone https://github.com/abdulsalamhassan/essentials.git ~/.claude/skills/essentials-repo
+git clone https://github.com/abdulsalamhassan/essential_skills.git ~/.claude/skills/essentials-repo
 ln -s ~/.claude/skills/essentials-repo/essentials ~/.claude/skills/essentials
 ```
 
